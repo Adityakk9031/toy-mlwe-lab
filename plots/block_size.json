@@ -1,0 +1,98 @@
+[
+ {
+  "d": 20,
+  "beta": 2,
+  "method": "LLL (beta=2)",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 0.2227640999869133
+ },
+ {
+  "d": 20,
+  "beta": 8,
+  "method": "BKZ-8",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 0.9279443666649362
+ },
+ {
+  "d": 20,
+  "beta": 16,
+  "method": "BKZ-16",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 1.617191933367091
+ },
+ {
+  "d": 20,
+  "beta": 0,
+  "method": "LLL x5 restarts",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 0.2186995332983012
+ },
+ {
+  "d": 24,
+  "beta": 2,
+  "method": "LLL (beta=2)",
+  "success": 1,
+  "trials": 3,
+  "mean_time": 0.32168263332763064
+ },
+ {
+  "d": 24,
+  "beta": 8,
+  "method": "BKZ-8",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 1.745608999975957
+ },
+ {
+  "d": 24,
+  "beta": 16,
+  "method": "BKZ-16",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 3.0592802333024642
+ },
+ {
+  "d": 24,
+  "beta": 0,
+  "method": "LLL x5 restarts",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 0.7935903666851422
+ },
+ {
+  "d": 28,
+  "beta": 2,
+  "method": "LLL (beta=2)",
+  "success": 0,
+  "trials": 3,
+  "mean_time": 0.4465572000093137
+ },
+ {
+  "d": 28,
+  "beta": 8,
+  "method": "BKZ-8",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 2.9095468999973186
+ },
+ {
+  "d": 28,
+  "beta": 16,
+  "method": "BKZ-16",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 4.455798999988474
+ },
+ {
+  "d": 28,
+  "beta": 0,
+  "method": "LLL x5 restarts",
+  "success": 3,
+  "trials": 3,
+  "mean_time": 1.506454333352546
+ }
+]
